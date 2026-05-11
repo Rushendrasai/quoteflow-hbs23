@@ -1,0 +1,25 @@
+{
+  "overview": "HBS23 Dynamic Price Quote Generator — a branded tool for service businesses to build real-time quotes with editable services, add-ons, tax, discounts, client info, and one-click PDF export.",
+  "features": [
+    "Base service selection (radio buttons, mutually exclusive)",
+    "Stackable add-ons with checkboxes",
+    "Inline editable service names and prices",
+    "Editable tax name and rate",
+    "First-time customer discount toggle",
+    "Live invoice sidebar with animated total counter",
+    "Client name and project address fields",
+    "PDF/print export with branded A4 template",
+    "Advertisement banners (top and bottom)",
+    "Navigation and footer with external links",
+    "LocalStorage persistence for all state"
+  ],
+  "category": "productivity",
+  "tags": [
+    "quote-generator",
+    "pricing",
+    "service-business",
+    "pdf-export",
+    "calculator"
+  ],
+  "last_updated": "2026-05-11T06:47:05.257Z"
+}
